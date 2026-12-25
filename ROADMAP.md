@@ -21,7 +21,7 @@ Status re-checked 2026-12-25 against `origin/main`: no course or code change sin
 **Status: the 48-lesson course is complete.** All lessons and milestones are implemented, and CI checks them on every push.
 
 ## Housekeeping to do after the content landed
-1. Tag the milestones: `milestone-1` (end of lesson 03 / Week 1), `milestone-2` (lesson 08), `milestone-3` (lesson 16), `milestone-4` (lesson 20), `milestone-5` (lesson 32), `milestone-6` (lesson 40) and `milestone-7` (lesson 48), and a `v1.0.0` release (the website can pin to it).
+1. ✅ Done (tags present on `origin`, checked 2026-12-26; a GitHub release object for `v1.0.0` is still to be created). Tag the milestones: `milestone-1` (end of lesson 03 / Week 1), `milestone-2` (lesson 08), `milestone-3` (lesson 16), `milestone-4` (lesson 20), `milestone-5` (lesson 32), `milestone-6` (lesson 40) and `milestone-7` (lesson 48), and a `v1.0.0` release (the website can pin to it).
 2. Build the Docker image on a machine with Docker and fix anything the text-only checks of lesson 45 could not see. Update the honest note at the top of lessons 45 and 46.
 3. Run the whole course once with a real group; fold their stumbling blocks into the troubleshooting tables and the instructor guide.
 4. Review the TESDA mapping and the lesson 48 rubric against the current Training Regulations with a TESDA-accredited trainer.

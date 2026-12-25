@@ -21,7 +21,7 @@ This repository is **public**. Commit only generic, publishable content.
   `./mvnw -B -Pstudent test-compile`, `bash scripts/run-examples.sh`
   (`scripts/run-examples.ps1` on Windows).
 
-**File map (this repository):** `docs/ENGINEERING-STATUS.md` and `docs/HANDOVER.md` → `ROADMAP.md` (status table, "Housekeeping to do", "Sensible future work"); `docs/DECISIONS.md` → `CHANGELOG.md` and git history; no `docs/BUSINESS-RULES.md` (binding rules are this file, `docs/SPEC.md` and `CONTRIBUTING.md`); `docs/agent-memory/` is not kept in this public repository. Full index: `docs/CONTEXT.md`.
+**File map (this repository):** `docs/ENGINEERING-STATUS.md` and `docs/HANDOVER.md` → `ROADMAP.md` (status table, "Housekeeping to do", "Sensible future work"); `docs/DECISIONS.md` holds repository decisions and pending owner approvals (course-content history is in `CHANGELOG.md`); verification results are in `docs/TEST-EVIDENCE.md`; no `docs/BUSINESS-RULES.md` (binding rules are this file, `docs/SPEC.md` and `CONTRIBUTING.md`); `docs/agent-memory/` is not kept in this public repository. Full index: `docs/CONTEXT.md`.
 
 <!-- agent-governance:begin v1 2026-12-25 -->
 ## Agent rules (every AI agent: Claude, Codex, Junie, others)
