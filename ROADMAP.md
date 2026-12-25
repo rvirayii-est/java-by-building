@@ -2,6 +2,8 @@
 
 Spec-first: each milestone starts with updates to [docs/SPEC.md](docs/SPEC.md).
 
+Status re-checked 2026-12-25 against `origin/main`: no course or code change since this table was last updated (2026-11-12); the only later non-docs commit adds a `.gitleaks.toml`.
+
 | Milestone | Weeks | Scope | Status |
 |---|---|---|---|
 | Foundation | — | Spec, curriculum, TESDA mapping, CI, templates, lessons 01–03 | ✅ v0.1 |
