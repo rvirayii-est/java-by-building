@@ -1,0 +1,14 @@
+# gitleaks config: default rules plus narrow allowlists for reviewed false positives (Phase 3 audit, 2026-12-25).
+# Each entry names what it hides and why. Real secrets are removed from files, never allowlisted.
+# Paths are matched on the file name only, so the same entry works for `gitleaks git` and for a flattened docs export.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Course demo login for the lesson-41 app running on the learner's own PC (taught in lessons/41-auth-basics)"
+targetRules = ["curl-auth-user"]
+condition = "AND"
+paths = ['''SETUP\.md$''']
+regexTarget = "line"
+regexes = ['''demo passwords are for learning on your own PC only''']
