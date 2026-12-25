@@ -26,7 +26,7 @@ repository layout at `origin/main` 854fb7e. `docs/SPEC.md` section 6 has the ful
 ## Data flow
 
 Learners clone the repository and work lesson by lesson; tests in `starter/` and
-`exercises/` fail until the TODOs are done. A separate website (currently deV633, via its `scripts/sync-course.mjs`) consumes
+`exercises/` fail until the TODOs are done. A separate website (via its `scripts/sync-course.mjs`) consumes
 `lessons/index.json` and lesson content per `docs/WEBSITE-INTEGRATION.md`.
 
 ## CI
