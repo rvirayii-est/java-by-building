@@ -20,6 +20,7 @@ evolving Inventory and Sales Management System, aimed at beginners and TESDA tra
 | Handover / next steps | `ROADMAP.md`, "Housekeeping to do" and "Sensible future work" |
 | Contribution rules | `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` |
 | Learner setup | `docs/SETUP.md` |
+| Environments | None hosted. Learners run the app on their own PC at `http://localhost:8080` with an embedded H2 file database (`spring.datasource.url=jdbc:h2:file:...` in the lesson `application.properties`); no database server, identity provider or shared service is used. There is no `docs/ENVIRONMENTS.md`, and no workstation or local-stack decision applies to this repository (checked 2026-12-25). |
 | Instructor runbook | `docs/INSTRUCTOR-GUIDE.md` |
 | Website integration contract | `docs/WEBSITE-INTEGRATION.md`, `lessons/index.json` |
 | Agent memory | Not kept in this public repository. |
